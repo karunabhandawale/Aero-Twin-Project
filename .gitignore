@@ -1,0 +1,17 @@
+
+# Python environment
+aerotwin-env/
+venv/
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
+dist/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+
